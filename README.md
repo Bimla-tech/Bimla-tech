@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hi 👋, I'm Bimla godara</h1>
-<h3 align="center">A passionate fronted developer from India</h3>
+<h3 align="center">A passionate software developer from India having basic knowledge of ai, ml</h3>
 
 
 
